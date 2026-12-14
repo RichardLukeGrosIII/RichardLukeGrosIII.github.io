@@ -14,11 +14,11 @@ const scenery = {
   building: {
     imageUrl: "images/backgrounds/building.png",
     loopWidth: 1400,
-    instances: [{ x: 400, width: 100, height: 300, speedX: -2 }],
+    instances: [{ x: 600, width: 100, height: 300, speedX: -2 }, { x: 250, width: 200, height: 400, speedX: -2}],
   },
   lamp: {
     imageUrl: "images/backgrounds/lamp.png",
     loopWidth: 1400,
-    instances: [{ x: 700, width: 50, height: 150, speedX: 0 }],
+    instances: [{ x: 700, width: 50, height: 150, speedX: -50 }, { x: 100, width: 150, height: 100, speedX: -50}],
   },
 };

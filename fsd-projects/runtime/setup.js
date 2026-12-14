@@ -3,7 +3,7 @@
 const THEME = {
   upperBackground: "midnightblue",
   ground: "slategrey",
-  lowerBackground: "darkgreen",
+  lowerBackground: "green",
 };
 
 // These control the ground position and height:
@@ -12,15 +12,15 @@ const groundHeight = 50; // Height of the ground
 
 // Change these to change the HUD, including health bar colors and sizes
 const HUD_SETTINGS = {
-  textColor: "white",
+  textColor: "black",
   textFont: "20px Arial",
   levelPosition: { x: 20, y: 30 },
   scorePosition: { x: 200, y: 30 },
   healthBarPosition: { x: 400, y: 15 },
   healthBarSize: { width: 300, height: 25 },
-  healthBarBorderColor: "black",
-  healthBarFillColor: "green",
-  healthBarBackgroundColor: "darkred",
+  healthBarBorderColor: "green",
+  healthBarFillColor: "cyan",
+  healthBarBackgroundColor: "pink",
 };
 // === END STUDENT SETTINGS ===
 
