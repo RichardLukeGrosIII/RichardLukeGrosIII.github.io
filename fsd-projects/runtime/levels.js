@@ -77,7 +77,7 @@ let currentLevelIndex = 0;
 const DEFAULT_VALUES = {
   obstacle: {
     spikes: {
-      imageUrl: "images/interactable/spikes.png",
+      imageUrl: "images/interactable/snare.png",
       width: 48,
       height: 48,
       hitWidth: 40,
@@ -96,7 +96,7 @@ const DEFAULT_VALUES = {
   },
   enemy: {
     bug: {
-      imageUrl: "images/interactable/bug.png",
+      imageUrl: "images/interactable/surge.png",
       width: 75,
       height: 75,
       hitWidth: 75,
@@ -115,7 +115,7 @@ const DEFAULT_VALUES = {
   },
   powerup: {
     healthUp: {
-      imageUrl: "images/interactable/health-up.png",
+      imageUrl: "images/interactable/peachCobbler.png",
       width: 32,
       height: 32,
       hitWidth: 32,
@@ -134,7 +134,7 @@ const DEFAULT_VALUES = {
   },
   goal: {
     flag: {
-      imageUrl: "images/interactable/flag.png",
+      imageUrl: "images/interactable/rifts.png",
       width: 100,
       height: 100,
       hitWidth: 100,
@@ -153,7 +153,7 @@ const DEFAULT_VALUES = {
   },
   platform: {
     basicPlatform: {
-      imageUrl: "images/interactable/basic-platform.png",
+      imageUrl: "images/interactable/platformNew.png",
       width: 200,
       height: 50,
       hitWidth: 200,

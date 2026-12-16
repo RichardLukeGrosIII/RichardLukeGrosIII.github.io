@@ -9,7 +9,7 @@ const scenery = {
   moon: {
     imageUrl: "images/backgrounds/moon.png",
     loopWidth: 0,
-    instances: [{ x: 100, y: 175, width: 150, height: 150 }],
+    instances: [{ x: 0, y: 175, width: 150, height: 150 }],
   },
   building: {
     imageUrl: "images/backgrounds/building.png",
@@ -24,7 +24,7 @@ const scenery = {
     loopWidth: 1400,
     instances: [
       { x: 700, width: 50, height: 150, speedX: -4 },
-      { x: 100, width: 150, height: 100, speedX: -4 },
+      { x: 100, width: 50, height: 100, speedX: -4 },
     ],
   },
 };

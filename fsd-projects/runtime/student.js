@@ -3,49 +3,54 @@ function moveScenery() {
     var buildingInstance = scenery.building.instances[i];
     buildingInstance.x += buildingInstance.speedX - currentLevel.speed;
     if (buildingInstance.x + buildingInstance.width < 0) {
-     buildingInstance.x = scenery.building.loopWidth;
+      buildingInstance.x = scenery.building.loopWidth;
     }
   }
   for (var i = 0; i < scenery.lamp.instances.length; i++) {
     var lampInstance = scenery.lamp.instances[i];
     lampInstance.x += lampInstance.speedX - currentLevel.speed;
     if (lampInstance.x + lampInstance.width < 0) {
-     lampInstance.x = scenery.lamp.loopWidth;
+      lampInstance.x = scenery.lamp.loopWidth;
     }
   }
 }
 
 function generateLevel() {
-  for (var i = 0; i < LEVELS[currentLevel[gameObjects.length]]; i++) {
-  var currentObject = currentLevel.gameObjects[i];
-  create(currentObject);
+  for (var i = 0; i < currentLevel.gameObjects.length; i++) {
+    var currentObject = currentLevel.gameObjects[i];
+    create(currentObject);
   }
 }
 
 function create(obj) {
   if (obj.type === "obstacle") {
-    make(obj)
-  }
-  else if (obj.type === "enemy") {
-    make(obj)
-  }
-  else if (obj.type === "powerup") {
-    make(obj)
-  }
-  else if (obj.type === "goal") {
-    make(obj)
-  }
-  else if (obj.type === "platform") {
-    make(obj)
+    makeObstacle(obj);
+  } else if (obj.type === "enemy") {
+    makeEnemy(obj);
+  } else if (obj.type === "powerup") {
+    makePowerup(obj);
+  } else if (obj.type === "goal") {
+    makeGoal(obj);
+  } else if (obj.type === "platform") {
+    makePlatform(obj);
   }
 }
 
 function filterObjects(type) {
-  // TODO 5: Return only the game objects of the specified type
+  var matches = [];
+  for (let i = 0; i < currentLevel.gameObjects.length; i++) {
+    if (currentLevel.gameObjects[i].type === type) {
+      matches.push(currentLevel.gameObjects[i]);
+    }
+    return matches;
+  }
 }
 
 function moveGameObjects(objectList) {
-  // TODO 6: Move all game objects of a single type based on speeds
+  for (let i = 0; i < objectList.length; i++) {
+    var currentObj = objectList[i];
+    currentObj.x += currentObj.speedX - currentLevel.speed;
+  }
 }
 
 function handleProjectileCollisions() {
