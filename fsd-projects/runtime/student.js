@@ -19,6 +19,7 @@ function generateLevel() {
   for (var i = 0; i < currentLevel.gameObjects.length; i++) {
     var currentObject = currentLevel.gameObjects[i];
     create(currentObject);
+    console.log(currentObject.type, currentObject.kind);
   }
 }
 
@@ -39,11 +40,12 @@ function create(obj) {
 function filterObjects(type) {
   var matches = [];
   for (var i = 0; i < currentLevel.gameObjects.length; i++) {
-    if (currentLevel.gameObjects[i["type"]] === type) {
-      matches.push(currentObjects[i]);
+    var currentObject = currentLevel.gameObjects[i];
+    if (currentObject.type === type) {
+      matches.push(currentLevel.gameObjects[i]);
     }
-    return matches;
   }
+  return matches;
 }
 
 function moveGameObjects(objectList) {

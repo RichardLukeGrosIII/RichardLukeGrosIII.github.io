@@ -153,7 +153,7 @@ const DEFAULT_VALUES = {
   },
   platform: {
     basicPlatform: {
-      imageUrl: "images/interactable/platformNew.png",
+      imageUrl: "images/interactable/basicPlatform.png",
       width: 200,
       height: 50,
       hitWidth: 200,
