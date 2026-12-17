@@ -39,9 +39,8 @@ function create(obj) {
 function filterObjects(type) {
   var matches = [];
   for (let i = 0; i < currentLevel.gameObjects.length; i++) {
-    var placeholder = currentLevel.gameObjects[i];
-    if (placeholder.type === type) {
-      matches.push(placeholder[i]);
+    if (currentLevel.gameObjects[i["type"]] === type) {
+      matches.push(currentObjects[i]);
     }
     return matches;
   }
