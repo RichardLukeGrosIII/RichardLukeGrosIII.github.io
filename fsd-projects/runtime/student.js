@@ -56,7 +56,15 @@ function moveGameObjects(objectList) {
 }
 
 function handleProjectileCollisions() {
-  // TODO 8: Handle collisions between projectiles and enemies
+  /*
+  for (var i = 0; i < currentLevel.gameObjects.length; i++) {
+  var currentObject = currentLevel.gameObjects[i];
+  for (var j = 0; j < currentLevel.gameObjects.length; j++) {
+  var currentProjectile = 
+  }
+  }
+
+  */
 }
 
 function handleHallebotGenericCollisions() {
