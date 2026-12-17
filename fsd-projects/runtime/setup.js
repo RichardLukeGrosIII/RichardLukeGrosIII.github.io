@@ -15,7 +15,7 @@ const HUD_SETTINGS = {
   textColor: "black",
   textFont: "20px Arial",
   levelPosition: { x: 20, y: 30 },
-  scorePosition: { x: 200, y: 30 },
+  scorePosition: { x: 300, y: 30 },
   healthBarPosition: { x: 400, y: 15 },
   healthBarSize: { width: 300, height: 25 },
   healthBarBorderColor: "green",

@@ -38,7 +38,7 @@ function create(obj) {
 
 function filterObjects(type) {
   var matches = [];
-  for (let i = 0; i < currentLevel.gameObjects.length; i++) {
+  for (var i = 0; i < currentLevel.gameObjects.length; i++) {
     if (currentLevel.gameObjects[i["type"]] === type) {
       matches.push(currentObjects[i]);
     }
@@ -47,7 +47,7 @@ function filterObjects(type) {
 }
 
 function moveGameObjects(objectList) {
-  for (let i = 0; i < objectList.length; i++) {
+  for (var i = 0; i < objectList.length; i++) {
     var currentObj = objectList[i];
     currentObj.x += currentObj.speedX - currentLevel.speed;
   }

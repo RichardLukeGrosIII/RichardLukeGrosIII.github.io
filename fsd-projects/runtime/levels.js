@@ -2,7 +2,7 @@
 // TODOs 7, 11, and 12 will require changes to this section
 const LEVELS = [
   {
-    name: "Level 1",
+    name: "Beginning Of The Outdoors",
     speed: 2,
     gameObjects: [
       { type: "obstacle", kind: "spikes", x: 1600, y: groundY },
@@ -35,7 +35,7 @@ const LEVELS = [
     ],
   },
   {
-    name: "Level 2",
+    name: "Approaching The World Lotus",
     speed: 3,
     gameObjects: [
       { type: "obstacle", kind: "spikes", x: 1600, y: groundY },
