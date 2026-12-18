@@ -60,7 +60,10 @@ function handleProjectileCollisions() {
   for (var i = 0; i < currentLevel.gameObjects.length; i++) {
   var currentObject = currentLevel.gameObjects[i];
   for (var j = 0; j < currentLevel.gameObjects.length; j++) {
-  var currentProjectile = 
+  var currentProjectile = not sure really
+  if (isCollidingWithProjectile(currentProjectile, currentObject) === true) {
+  handleProjectileObjectCollision(j, i);
+  }
   }
   }
 
@@ -68,9 +71,21 @@ function handleProjectileCollisions() {
 }
 
 function handleHallebotGenericCollisions() {
-  // TODO 9: Handle collisions between Hallebot and game objects
+  for (var i = 0; i < gameObjects.length; i++) {
+    var currentObject = gameObjects[i];
+    if (currentObject[i] !== "platform") {
+      if (isGenericCollision(currentObject) === true) {
+        handleHallebotGenericCollisions(i);
+      }
+    }
+  }
 }
 
 function triggerLevelTransition() {
-  // TODO 10: Transition to the next level or show win screen
+  currentLevelIndex += 1;
+  currentLevel[0] = currentLevelIndex;
+  gameObjects = [];
+  if (currentLevelIndex >= LEVELS.length) {
+    player.winConditionMet = true;
+  }
 }
