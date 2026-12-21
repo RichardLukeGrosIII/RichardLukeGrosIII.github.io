@@ -19,7 +19,7 @@ function generateLevel() {
   for (var i = 0; i < currentLevel.gameObjects.length; i++) {
     var currentObject = currentLevel.gameObjects[i];
     create(currentObject);
-    console.log(currentObject.type, currentObject.kind);
+    // console.log(currentObject.type, currentObject.kind);
   }
 }
 
@@ -39,10 +39,10 @@ function create(obj) {
 
 function filterObjects(type) {
   var matches = [];
-  for (var i = 0; i < currentLevel.gameObjects.length; i++) {
-    var currentObject = currentLevel.gameObjects[i];
+  for (var i = 0; i < gameObjects.length; i++) {
+    var currentObject = gameObjects[i];
     if (currentObject.type === type) {
-      matches.push(currentLevel.gameObjects[i]);
+      matches.push(gameObjects[i]);
     }
   }
   return matches;
@@ -56,18 +56,17 @@ function moveGameObjects(objectList) {
 }
 
 function handleProjectileCollisions() {
-  /*
-  for (var i = 0; i < currentLevel.gameObjects.length; i++) {
-  var currentObject = currentLevel.gameObjects[i];
-  for (var j = 0; j < currentLevel.gameObjects.length; j++) {
-  var currentProjectile = not sure really
-  if (isCollidingWithProjectile(currentProjectile, currentObject) === true) {
-  handleProjectileObjectCollision(j, i);
+  for (var i = 0; i < gameObjects.length; i++) {
+    var currentObject = gameObjects[i];
+    for (var j = 0; j < projectiles.length; j++) {
+      var currentProjectile = projectiles[j];
+      if (
+        isCollidingWithProjectile(currentProjectile, currentObject) === true
+      ) {
+        handleProjectileObjectCollision(j, i);
+      }
+    }
   }
-  }
-  }
-
-  */
 }
 
 function handleHallebotGenericCollisions() {
@@ -75,7 +74,7 @@ function handleHallebotGenericCollisions() {
     var currentObject = gameObjects[i];
     if (currentObject[i] !== "platform") {
       if (isGenericCollision(currentObject) === true) {
-        handleHallebotGenericCollisions(i);
+        handleHallebotGenericCollision(i);
       }
     }
   }
@@ -83,8 +82,9 @@ function handleHallebotGenericCollisions() {
 
 function triggerLevelTransition() {
   currentLevelIndex += 1;
-  currentLevel[0] = currentLevelIndex;
+  currentLevel = LEVELS[currentLevelIndex];
   gameObjects = [];
+  generateLevel(currentLevel);
   if (currentLevelIndex >= LEVELS.length) {
     player.winConditionMet = true;
   }

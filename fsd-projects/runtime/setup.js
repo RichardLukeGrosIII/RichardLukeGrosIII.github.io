@@ -20,7 +20,7 @@ const HUD_SETTINGS = {
   healthBarSize: { width: 300, height: 25 },
   healthBarBorderColor: "green",
   healthBarFillColor: "cyan",
-  healthBarBackgroundColor: "pink",
+  healthBarBackgroundColor: "magenta",
 };
 // === END STUDENT SETTINGS ===
 
