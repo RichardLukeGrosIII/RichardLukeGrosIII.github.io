@@ -96,6 +96,71 @@ const LEVELS = [
       { type: "goal", kind: "flag", x: 3000, y: groundY },
     ],
   },
+  {
+    name: "Escaping The World Lotus",
+    speed: 2,
+    gameObjects: [
+      { type: "obstacle", kind: "spikes", x: 200, y: groundY },
+      { type: "obstacle", kind: "spikes", x: 7300, y: groundY - 100 },
+      { type: "obstacle", kind: "spikes", x: 7500, y: groundY },
+      { type: "obstacle", kind: "spikes", x: 7500, y: groundY },
+      { type: "obstacle", kind: "spikes", x: 7500, y: groundY },
+      { type: "obstacle", kind: "spikes", x: 7500, y: groundY },
+      { type: "obstacle", kind: "spikes", x: 7500, y: groundY },
+      { type: "obstacle", kind: "spikes", x: 7500, y: groundY },
+      { type: "obstacle", kind: "spikes", x: 7500, y: groundY },
+      { type: "obstacle", kind: "spikes", x: 7500, y: groundY },
+      { type: "obstacle", kind: "spikes", x: 7500, y: groundY },
+      { type: "obstacle", kind: "spikes", x: 7500, y: groundY },
+      { type: "enemy", kind: "bug", x: 500, y: groundY },
+      { type: "enemy", kind: "bug", x: 1000, y: groundY - 100 },
+      { type: "enemy", kind: "bug", x: 5000, y: groundY },
+      { type: "enemy", kind: "bug", x: 5500, y: groundY - 100 },
+      { type: "enemy", kind: "bug", x: 7250, y: groundY - 100 },
+      { type: "enemy", kind: "bug", x: 4000, y: groundY },
+      { type: "powerup", kind: "healthUp", x: 100, y: groundY },
+      { type: "powerup", kind: "healthUp", x: 100, y: groundY },
+      { type: "powerup", kind: "healthUp", x: 100, y: groundY },
+      { type: "powerup", kind: "healthUp", x: 100, y: groundY },
+      { type: "powerup", kind: "healthUp", x: 100, y: groundY },
+      { type: "powerup", kind: "healthUp", x: 3780, y: groundY - 150 },
+      { type: "powerup", kind: "healthUp", x: 3780, y: groundY - 150 },
+      { type: "powerup", kind: "healthUp", x: 3780, y: groundY - 150 },
+      { type: "powerup", kind: "healthUp", x: 3780, y: groundY - 150 },
+      { type: "powerup", kind: "healthUp", x: 3780, y: groundY - 150 },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 800,
+        y: groundY - 50
+      },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 1250,
+        y: groundY - 50
+      },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 6000,
+        y: groundY - 100
+      },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 3750,
+        y: groundY - 100
+      },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 7200,
+        y: groundY - 50
+      },
+      { type: "goal", kind: "flag", x: 7500, y: groundY - 150}
+    ],
+  }
 ];
 
 let currentLevel = LEVELS[0];
